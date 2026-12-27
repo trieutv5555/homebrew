@@ -9,6 +9,10 @@ https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps.json
 ## App trong kho
 
 <!-- apps -->
+| App | Bản | Cập nhật |
+|---|---|---|
+| Embed List | 0.10.16 | [Tải file .ipk lên](https://github.com/trieutv5555/homebrew/upload/main/apps/embed-list) |
+| YouTube AdFree Whitelist | 0.6.0 | [Tải file .ipk lên](https://github.com/trieutv5555/homebrew/upload/main/apps/youtube-adfree-whitelist) |
 <!-- /apps -->
 
 ## Cập nhật app
