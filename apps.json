@@ -1,0 +1,24 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 2,
+    "maxPage": 1,
+    "itemsTotal": 2
+  },
+  "packages": [
+    {
+      "id": "vn.embedlist.webos",
+      "title": "Embed List",
+      "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/embed-list/icon.png",
+      "manifestUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/embed-list/manifest.json",
+      "shortDescription": "Xem danh sách link embed, m3u8 và kho phim"
+    },
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube AdFree Whitelist",
+      "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/icon.png",
+      "manifestUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/manifest.json",
+      "shortDescription": "YouTube không quảng cáo, có chế độ chỉ xem kênh được duyệt, thiết lập bằng điện thoại"
+    }
+  ]
+}
