@@ -1,14 +1,14 @@
 {
   "id": "vn.youtubewhitelist.setup",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "web",
   "title": "YouTube Whitelist",
   "appDescription": "Chọn kênh được xem trên YouTube AdFree Whitelist bằng điện thoại",
   "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-whitelist/icon.png",
   "sourceUrl": "https://github.com/trieutv5555/homebrew",
   "rootRequired": false,
-  "ipkUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-whitelist/vn.youtubewhitelist.setup_1.0.1_all.ipk",
+  "ipkUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-whitelist/vn.youtubewhitelist.setup_1.0.2_all.ipk",
   "ipkHash": {
-    "sha256": "0f7dbec6bee414dfdf987cd27ae8d1943ae099d845f2bdb3f895aa5cc468d747"
+    "sha256": "af33d37508605a0b042448ca44ee23d2834e1eee5032f06a8e23db5751bf059f"
   }
 }
