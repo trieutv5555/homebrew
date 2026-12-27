@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 2,
+    "count": 3,
     "maxPage": 1,
-    "itemsTotal": 2
+    "itemsTotal": 3
   },
   "packages": [
     {
@@ -18,7 +18,14 @@
       "title": "YouTube AdFree Whitelist",
       "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/icon.png",
       "manifestUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/manifest.json",
-      "shortDescription": "YouTube không quảng cáo, có chế độ chỉ xem kênh được duyệt, thiết lập bằng điện thoại"
+      "shortDescription": "YouTube không quảng cáo, có chế độ chỉ xem kênh được duyệt. Cần thêm app YouTube Whitelist để chọn kênh"
+    },
+    {
+      "id": "vn.youtubewhitelist.setup",
+      "title": "YouTube Whitelist",
+      "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-whitelist/icon.png",
+      "manifestUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-whitelist/manifest.json",
+      "shortDescription": "Chọn kênh được xem trên YouTube AdFree Whitelist bằng điện thoại"
     }
   ]
 }

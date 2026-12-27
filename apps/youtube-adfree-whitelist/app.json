@@ -1,5 +1,5 @@
 {
   "title": "YouTube AdFree Whitelist",
-  "description": "YouTube không quảng cáo, có chế độ chỉ xem kênh được duyệt, thiết lập bằng điện thoại",
+  "description": "YouTube không quảng cáo, có chế độ chỉ xem kênh được duyệt. Cần thêm app YouTube Whitelist để chọn kênh",
   "sourceUrl": "https://github.com/trieutv5555/youtube-webos"
 }
