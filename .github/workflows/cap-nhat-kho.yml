@@ -1,0 +1,29 @@
+name: Cập nhật kho
+
+on:
+  push:
+    branches: [main]
+    paths: ['apps/**', 'tao-kho.mjs', '.github/workflows/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: cap-nhat-kho
+
+jobs:
+  cap-nhat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node tao-kho.mjs
+      - name: Lưu thay đổi
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cập nhật kho"
+          git push

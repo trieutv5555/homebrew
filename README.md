@@ -6,8 +6,24 @@ Thêm link này trong Homebrew Channel (Settings, Add repository):
 https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps.json
 ```
 
-## Thêm hoặc cập nhật app
+## App trong kho
 
-1. Đặt file `id_phiên-bản_all.ipk`, `icon.png` và `app.json` vào `apps/<tên app>/`. Khi cập nhật thì thay file `.ipk` cũ.
-2. Chạy `node tao-kho.mjs`.
-3. Commit và push.
+<!-- apps -->
+<!-- /apps -->
+
+## Cập nhật app
+
+1. Bấm **Tải file .ipk lên** ở bảng trên, chọn file `.ipk` mới rồi bấm **Commit changes**.
+2. Chờ khoảng một phút. GitHub tự xoá bản cũ và cập nhật kho.
+
+Số phiên bản trong file `.ipk` phải cao hơn bản cũ.
+
+## Thêm app mới
+
+Mở `https://github.com/trieutv5555/homebrew/upload/main/apps/ten-app` (thay `ten-app`), rồi làm như trên. Tên, mô tả và icon được lấy từ file `.ipk`, sửa lại được trong `app.json` và `icon.png` của app.
+
+## Gỡ app
+
+Xoá thư mục của app trong `apps/`.
+
+Nếu tab **Actions** báo đỏ, mở lần chạy đó để xem lý do. Kho vẫn giữ nguyên bản đang có.
