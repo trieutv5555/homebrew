@@ -1,14 +1,14 @@
 {
   "id": "youtube.leanback.v4",
-  "version": "1.503.2",
+  "version": "1.503.3",
   "type": "web",
   "title": "YouTube AdFree Whitelist",
   "appDescription": "YouTube không quảng cáo, có chế độ chỉ xem kênh được duyệt. Cần thêm app YouTube Whitelist để chọn kênh",
   "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/icon.png",
   "sourceUrl": "https://github.com/trieutv5555/youtube-webos",
   "rootRequired": false,
-  "ipkUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/youtube.leanback.v4_1.503.2_all.ipk",
+  "ipkUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/youtube-adfree-whitelist/youtube.leanback.v4_1.503.3_all.ipk",
   "ipkHash": {
-    "sha256": "13b08f6ee32a15b2d43d86cfe944e1403580fd9f8976a72d99f2d37970a76703"
+    "sha256": "3dd32d4436c30592e0dc4bfef002e8c46b83d6f5851f16b25d2f93f87f934985"
   }
 }
