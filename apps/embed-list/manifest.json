@@ -1,14 +1,14 @@
 {
   "id": "vn.embedlist.webos",
-  "version": "0.10.16",
+  "version": "0.10.17",
   "type": "web",
   "title": "Embed List",
   "appDescription": "Xem danh sách link embed, m3u8 và kho phim",
   "iconUri": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/embed-list/icon.png",
   "sourceUrl": "https://github.com/trieutv5555/homebrew",
   "rootRequired": false,
-  "ipkUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/embed-list/vn.embedlist.webos_0.10.16_all.ipk",
+  "ipkUrl": "https://raw.githubusercontent.com/trieutv5555/homebrew/main/apps/embed-list/vn.embedlist.webos_0.10.17_all.ipk",
   "ipkHash": {
-    "sha256": "7b9e650cf73c9e176d244f6861de92c2bb284e418b770c2c93916e4218a35a73"
+    "sha256": "6673de47027661f2f1b5a0f947a7523bfd73b63ec2a775d22145a33fa368aaa2"
   }
 }
